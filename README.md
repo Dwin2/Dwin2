@@ -5,8 +5,7 @@ Harvard CS & Statistics '29 · ML systems, GPU performance, and LLM post-trainin
 - **ML Systems Researcher**, Prof. Minlan Yu's group, Harvard SEAS: GPU interference and isolation for speculative decoding ([speciso](https://github.com/dwin2/speciso))
 - **AI Engineer**, Kempner Institute (Prof. Amit Goldenberg): agentic LLM pipelines over 50M+ rows of multimodal data
 - **AI Research Assistant**, Harvard Business School (Prof. Max Bazerman): FastAPI/LLM assessment platform, load-tested and deployed on AWS
-- Previously **Software Engineer**, Hamming AI (YC '24): real-time monitoring and testing infrastructure for voice agents
-- USACO Platinum · 3× Coder of the Year (Toronto) · 2× Youth Bridge World Champion
+- Previously **Software Engineer**, Hamming AI (YC '24)
 
 ## Selected projects
 
